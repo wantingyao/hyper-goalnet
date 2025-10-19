@@ -1,0 +1,7 @@
+pip==23.3.1
+pytorch-lightning==1.5.6
+omegaconf
+einops
+h5py
+six
+imageio
