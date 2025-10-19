@@ -1,7 +1,7 @@
 task_name: 'coffee_d0'
 task_names: ['${task_name}']
 
-pretrained_path: "/home/alkane/hyperpolicy/hypergoal/training_ckpts/coffee_d0/version_40/checkpoints/coffee_d0-epoch=255.ckpt"
+pretrained_path: "" # your checkpoint model path
 achievable_hdf5_path: ./datasets/testing_data/${task_name}.hdf5
 
 device: 'cuda:0'

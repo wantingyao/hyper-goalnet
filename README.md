@@ -16,6 +16,8 @@
 
 This repository is the implementation code of the NeurIPS 2025 paper: **[Hyper-GoalNet: Goal-Conditioned Manipulation Policy Learning with HyperNetworks](https://neurips.cc/virtual/2025/poster/117261)**.
 
+![](/home/alkane/hyper-goalnet/assets/teaser.png)
+
 In this repo, we provide our implementation code of [training](#training) and [evaluation](#evaluation) in simulation. To simplify the process of reproducing our results, we also provide the [datasets](#data) generated from [MimicGen](https://github.com/NVlabs/mimicgen) and the corresponding [checkpoints](#checkpoints) for each task.
 
 ## Installation
@@ -36,6 +38,7 @@ In this repo, we provide our implementation code of [training](#training) and [e
 3. Install dependency packages
 
    ```
+   python -m pip install pip==23.3.1
    cd hyper-goalnet
    pip install -r requirements.txt
    ```
@@ -43,8 +46,8 @@ In this repo, we provide our implementation code of [training](#training) and [e
 4. We use [r3m](https://github.com/facebookresearch/r3m) pre-trained weights for our visual encoder.
 
    ```
-   cd ..
    git clone https://github.com/facebookresearch/r3m.git
+   cd r3m
    pip install -e .
    ```
 
@@ -52,6 +55,7 @@ In this repo, we provide our implementation code of [training](#training) and [e
 
    ```
    # Install robosuite
+   cd ..
    git clone https://github.com/ARISE-Initiative/robosuite.git
    cd robosuite
    git checkout b9d8d3de5e3dfd1724f4a0e6555246c460407daa
@@ -81,7 +85,7 @@ In this repo, we provide our implementation code of [training](#training) and [e
                self.sim.set_state_from_flattened(value)
                self.sim.forward()
                
-       def get_obss(self):
+       def get_obs(self):
            observations = (
                self.viewer._get_observations(force_update=True)
                if self.viewer_get_obs
@@ -90,7 +94,6 @@ In this repo, we provide our implementation code of [training](#training) and [e
    
            # Return new observations
            return observations
-   
    ```
 
 ## Data
@@ -100,7 +103,8 @@ The training and testing datasets used in our experiments are available for down
 Ensure your data is placed in the correct folders as specified in the project structure.
 
 ```
-cd hypergoal && mkdir -p datasets/{testing_data,training_data}
+cd ../hypergoal
+mkdir -p datasets/{testing_data,training_data}
 ```
 
 ```
@@ -127,16 +131,15 @@ cd hypergoal && mkdir -p datasets/{testing_data,training_data}
 Run the following script to start training. The training configuration is located at `hypergoal/configs/config.yaml`. The default training task is `coffee_d0`.
 
 ```
-cd hyper-goalnet
 python scripts/train.py
 ```
 
 ## Evaluation
 
-Update `hypergoal/configs/eval_config.yaml` with your checkpoint paths, then run the evaluation script.
+Update `hypergoal/configs/eval_config.yaml` with your checkpoint path, then run the evaluation script.
 
 ```
-python scripts/train.py
+python scripts/eval.py
 ```
 
 If you have a remote X server, set the DISPLAY variable to your actual display number:
