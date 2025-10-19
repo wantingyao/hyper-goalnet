@@ -6,8 +6,8 @@ achievable_hdf5_path: ./datasets/testing_data/${task_name}.hdf5
 
 device: 'cuda:0'
 
-use_threshold: True
-threshold: 0.13
+use_threshold: False
+threshold: None
 
 eval_cfg:
   bc_resize: [128, 128]

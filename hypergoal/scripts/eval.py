@@ -57,7 +57,7 @@ if __name__=="__main__":
     eval_config['model_path'] = os.path.dirname(config_path)
     eval_config['action_horizon'] = config['dataset_params']["action_horizon"]
     eval_config['model_name'] = os.path.splitext(os.path.basename(eval_config['pretrained_path']))[0]
-    eval_config['eval_path'] = os.path.join(eval_config['model_path'], f"{eval_config['task_name']}_{eval_config['model_name']}")
+    eval_config['eval_path'] = os.path.join(eval_config['model_path'], "evals", f"{eval_config['task_name']}_{eval_config['model_name']}")
     eval_config['video_path'] = os.path.join(eval_config['eval_path'], f"videos")
     
     # coffee-22, threading-21, three_piece_assembly-27, nut-21, mug-16, kitchen-22, coffee_pre-29
