@@ -16,7 +16,7 @@
 
 This repository is the implementation code of the NeurIPS 2025 paper: **[Hyper-GoalNet: Goal-Conditioned Manipulation Policy Learning with HyperNetworks](https://neurips.cc/virtual/2025/poster/117261)**.
 
-![](/home/alkane/hyper-goalnet/assets/teaser.png)
+![](assets/teaser.png)
 
 In this repo, we provide our implementation code of [training](#training) and [evaluation](#evaluation) in simulation. To simplify the process of reproducing our results, we also provide the [datasets](#data) generated from [MimicGen](https://github.com/NVlabs/mimicgen) and the corresponding [checkpoints](#checkpoints) for each task.
 
