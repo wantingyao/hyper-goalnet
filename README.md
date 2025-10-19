@@ -114,9 +114,9 @@ mkdir -p datasets/{testing_data,training_data}
 │   ├── configs/
 │   ├── datasets/
 │   │   ├── testing_data/
-│   │   │   └── ${task}.hdf5 	# plase your testing data here
+│   │   │   └── ${task}.hdf5 	# place your testing data here
 │   │   └── training_data/
-│   │       └── ${task}.hdf5 	# plase your training data here
+│   │       └── ${task}.hdf5 	# place your training data here
 │   ├── models/
 │   ├── scripts/
 │   ├── utils/
