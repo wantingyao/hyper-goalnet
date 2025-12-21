@@ -14,7 +14,7 @@
 
 ## Overview
 
-This repository is the implementation code of the NeurIPS 2025 paper: **[Hyper-GoalNet: Goal-Conditioned Manipulation Policy Learning with HyperNetworks](https://neurips.cc/virtual/2025/poster/117261)**.
+This repository is the implementation code of the NeurIPS 2025 paper: **[Hyper-GoalNet: Goal-Conditioned Manipulation Policy Learning with HyperNetworks](https://arxiv.org/abs/2512.00085)**.
 
 ![](assets/teaser.png)
 
@@ -156,9 +156,18 @@ export DISPLAY=:0
 
 You can download our trained checkpoints from [Link](https://drive.google.com/drive/folders/1RITLEAI4TJ5lu915NC4bvumSxkV_iCkK?usp=sharing).
 
-## Acknowledgement
-
 ## Citations
+
+Please cite [Hyper-GoalNet](https://arxiv.org/abs/2512.00085) if you find this repository helpful:
+
+```
+@article{zhou2025hyper,
+  title={Hyper-GoalNet: Goal-Conditioned Manipulation Policy Learning with HyperNetworks},
+  author={Zhou, Pei and Yao, Wanting and Luo, Qian and Zhou, Xunzhe and Yang, Yanchao},
+  journal={arXiv preprint arXiv:2512.00085},
+  year={2025}
+}
+```
 
 ## License
 
